@@ -1,0 +1,21 @@
+name: bedwars2025
+version: '1.0-SNAPSHOT'
+main: lchs.bedwars2025.Bedwars2025
+api-version: '1.20'
+commands:
+  bw:
+    description: "Bedwars2025主指令"
+    usage: "未知指令输入 /bw help 获取帮助"
+    permission: bw.base
+  bwadmin:
+    description: "Bedwars2025管理指令"
+    usage: "使用bwadmin管理插件"
+    permission: bw.admin
+permissions:
+  bw.base:
+    description: "普通玩家权限"
+    default: true
+  bw.admin:
+    description: "管理员权限"
+    default: op
+
